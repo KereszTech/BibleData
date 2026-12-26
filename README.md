@@ -12,6 +12,10 @@ This project is happening in Hungary so most strings are in Hungarian with plans
 - Library (proposed): Structured Bible scripture texts in multiple languages.
 - Referencing (proposed): International cross-referencing standard that works for every verse for every Bible translation.
 
+## React genealogy viewer
+
+See [viewer/README.md](viewer/README.md) for running the interactive map and local JSON editor.
+
 ## Contributing
 
 This project is in its initial phase. Currently the fundaments are being layed down. We plan to include more people in the future but if you feel the dedication get in touch with totymedli via [GitHub](https://github.com/totymedli) or [Twitter](https://twitter.com/totymedli).

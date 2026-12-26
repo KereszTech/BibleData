@@ -1,0 +1,54 @@
+[
+  {
+    "type": "allies",
+    "members": [
+      102,
+      117,
+      118,
+      119
+    ],
+    "source": [
+      "Gen 14,13"
+    ]
+  },
+  {
+    "type": "allies",
+    "members": [
+      102,
+      127
+    ],
+    "source": [
+      "Gen 21,27"
+    ]
+  },
+  {
+    "type": "friends",
+    "members": [
+      127,
+      177
+    ],
+    "source": [
+      "Gen 26,26"
+    ]
+  },
+  {
+    "type": "allies",
+    "members": [
+      124,
+      127
+    ],
+    "source": [
+      "Gen 21,27"
+    ]
+  },
+  {
+    "type": "friends",
+    "members": [
+      190,
+      276
+    ],
+    "source": [
+      "Gen 38,12"
+    ]
+  }
+]
