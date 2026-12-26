@@ -62,9 +62,10 @@ export default function Map({
           continue;
         ctx.strokeStyle = ["father", "mother", "child"].includes(e.type)
           ? "#b7c3bd"
-          : ["marriage", "concubine"].includes(e.type)
+          : (e.to.kind === "junction" && e.to.relationshipTypes.length > 0) ||
+              ["marriage", "concubine", "fornication", "adultery", "rape"].includes(e.type)
             ? "#c29666"
-            : "#93afbd";
+            : "#d3d3d3";
         ctx.setLineDash(
           ["father", "mother", "child"].includes(e.type)
             ? []
@@ -97,11 +98,16 @@ export default function Map({
           ctx.fillStyle = ctx.strokeStyle;
           ctx.fill();
         }
-        if (v.k > 0.65) {
+        const label = e.to.kind === "junction"
+          ? e.to.relationshipTypes.join(" / ")
+          : ["father", "mother", "child", "parents"].includes(e.type)
+            ? ""
+            : e.type;
+        if (v.k > 0.65 && label) {
           ctx.textAlign = "center";
           ctx.fillStyle = "#75857d";
           ctx.font = `${10 / v.k}px sans-serif`;
-          ctx.fillText(e.type, (a.x + b.x) / 2, (a.y + b.y) / 2);
+          ctx.fillText(label, (a.x + b.x) / 2, (a.y + b.y) / 2);
         }
       }
       ctx.setLineDash([]);
