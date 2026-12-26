@@ -63,12 +63,13 @@
 - Hén Mispát (Kádes) [H5880]: GEN 14,7
 - Kádes [H6946]: GEN 14,7
 - Hácacon-Támár [H2688]: GEN 14,7
-- Dán: [H1835] GEN 14,14
-- Hóba: [H2327] GEN 14,15
-- Damaszkusz: [H1834] GEN 14,15
-- Sáve völgye/király völgye: [H7740] GEN 14,17
-- Sálem: [H8004] GEN 14,18
-- Súr: [H7793] GEN 16,7
+- Dán [H1835]: GEN 14,14
+- Hóba [H2327]: GEN 14,15
+- Damaszkusz [H1834]: GEN 14,15
+- Sáve völgye/király völgye [H7740]: GEN 14,17
+- Sálem [H8004]: GEN 14,18
+- Súr [H7793]: GEN 16,7
+ - Súr pusztája [H7793]: Exod 15,22
 - Lakhai Rói (forrás) [H883]: GEN 16,14
 - Béred [H1260]: GEN 16,14
 - Beérseba [H884]: GEN 21,14
@@ -118,7 +119,21 @@
 - Ramszesz (földje) [H7486]: GEN 47,11
 - Efron mezeje [H7704 H6085]: GEN 49,29
 - Atád szérűjé [H1637 H329]: GEN 50,10
-- Ábel Micrajim [H67]: GEN 50,11 
+- Ábel Micrajim [H67]: GEN 50,11
 - Pithom [H6619]: Exod 1,11
 - Midián földje [H776 H4080]: Exod 2,15 [344]
 - Hóreb (Isten hegye) [H2722]: Exod 3,1 [344]
+- Vörös-tenger pusztálya [H4057 H5488 H3220]: Exod 13,18
+- Ethám [H864]: Exod 13,20
+- Pi-Hahi-róth [H6367]: Exod 14,2
+- Migdol [H4024]: Exod 14,2
+- Baál-Cefón [H1189]: Exod 14,2
+- Mára [H4785]: Exod 15,23
+- Élim [H362]: Exod 15,27
+- Szin pusztája [H5512]: Exod 16,1
+- Sínai [H5514]: Exod 16,1
+ - Sínai puszta [h4057 H5514]: Exod 19,1
+- Massza [H4532]: Exod 17,7
+- Mériba [H4809]: Exod 17,7
+- Jehova-Nisszi [H3071]: Exod 17,15
+- Filiszteusok tengere [H3220 H6430]: Exod 23,31

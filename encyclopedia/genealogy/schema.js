@@ -76,7 +76,7 @@
 		sources: ['Gen 36,9'],
 	}],
 	occupations: [{
-		id: 'duke|king|priest',
+		id: 'duke|king|priest|prophet',
 		sources: ['Gen 1,1'],
 	}],
 	note: '',

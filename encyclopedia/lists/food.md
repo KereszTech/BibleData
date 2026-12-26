@@ -1,5 +1,6 @@
 - kenyér [lechem]: GEN 3,19
  - ennivaló [lechem]: GEN 43,31
+ - kovásztalan kenyér [matstsah]: Exod 12,8
 - föld gyümölcse [priy 'adamah]: GEN 4,3
 - bor [yayin]: GEN 9,21
 - lisztláng [coleth qemach]: GEN 18,6
@@ -26,3 +27,7 @@
 - dió (pisztácia?) [boten]: GEN 43,11
 - mandula [shaqed]: GEN 43,11
 - csemege [ma'adan]: GEN 49,20 
+- keserű füvek [mror]: Exod 12,8
+- tészta [batseq]: Exod 12,34
+- húsos fazék [basar ciyr]: Exod 16,3
+- manna/mán [man]: Exod 16,15; Exod 16,31

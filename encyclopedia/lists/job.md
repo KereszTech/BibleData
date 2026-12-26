@@ -35,3 +35,4 @@
 - sarcoltató [nagas]: Exod 5,6
 - felvigyázó [shoter]: Exod 5,14
 - szolga [ebed]: Exod 5,15
+- próféta [nbiy'ah]: Exod 15,20

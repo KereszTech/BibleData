@@ -1,6 +1,7 @@
 - szív [leb]: GEN 6,5
  - szív (belek?) [racham]: GEN 43,30
 - láb [regel]: GEN 8,9
+- lábszár [kara']: Exod 12,9
 - ágyék [me'ah]: GEN 15,4
 - arc [paniym]: GEN 17,3
  - arc ['aph]: GEN 48,12
@@ -15,7 +16,7 @@
 - sarok [aqeb]: GEN 25,26
 - nyak [tsavva'r]: GEN 27,16
 - fej vagy párna fejhely? [mra'ashah]: GEN 28,11
- - fej [ro'sh]: GEN 40,16
+ - fej [ro'sh]: GEN 40,16, Exod 12,9
  - koponya (fej?) [qodqod]: GEN 49,26
 - száj, ajak [peh]: GEN 29,2; Exod 4,10
 - csont [etsem]: GEN 29,14
@@ -33,5 +34,6 @@
 - emlők [shad]: GEN 49,25
 - nyelv [lashown]: Exod 4,10
 - vér
+- belső [qereb]: Exod 12,9
 
 - köröm (igazából pata) [parcah]: Exod 10,26

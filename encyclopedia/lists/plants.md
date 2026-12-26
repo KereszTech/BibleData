@@ -28,3 +28,6 @@
 - gyékény [gome']: Exod 2,3
 - sás [cuwph]: Exod 2,3
 - csipkebokor [cnah]: Exod 3,1
+- izsóp ['ezowb]: Exod 12,22
+- koriándrom [gad]: Exod 16,31
+- mandulavirág [shaqad]: Exod 25,33

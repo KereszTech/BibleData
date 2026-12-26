@@ -19,6 +19,7 @@
 - galamb [yownah]: GEN 8,8
 - mozgó állatok [remes chay]: GEN 9,3
 - ökör [baqar]: GEN 12,16; Exod 9,3
+ - szarvasmarha [baqar]: Exod 12,38
 - szamár [chamowr 'athown']: GEN 12,16; Exod 9,3
 - teve [gamal]: GEN 12,16; Exod 9,3
 - üsző [eglah]: GEN 15,9
@@ -51,3 +52,7 @@
 - tetű (tipoly) [ken]: Exod 8,16
 - áralmas bogár (bögöly) [arob ebed]: Exod 8,21
 - sáska ['arbeh]: Exod 10,4
+- fürj [slav]: Exod 16,13
+- sas [nesher]: Exod 19,4
+- darázs [tsir'ah]: Exod 23,28
+- borz [tachash]: Exod 25,5

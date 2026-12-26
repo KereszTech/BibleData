@@ -3,6 +3,17 @@
 - bdellium: GEN 2,12
 - ónixkő: GEN 2,12
 - ezüst [keceph]: GEN 13,2
+- szárdiusz [odem]: Exod 28,17
+- topáz [pitdah]: Exod 28,17
+- smaragd [bareqeth]: Exod 28,17
+- karbunkulus [nophek]: Exod 28,18
+- zafír [cappiyr]: Exod 28,18
+- gyémánt [yahalom]: Exod 28,18
+- jácint [leshem]: Exod 28,19
+- agát [shbuw]: Exod 28,19
+- ametiszt [achlamah]: Exod 28,19
+- krizolit [tarshiysh]: Exod 28,20
+- jáspis [yashpheh]: Exod 28,20
 
 # Ruházat
 - bőrruha [kthoneth]: GEN 3,21
@@ -22,6 +33,11 @@
 - zsinór [pathiyl]: GEN 38,18
 - nyaklánc [rabiyd]: GEN 41,42
 - saru [na'al]: Exod 3,5
+- efód ['ephowd]: Exod 28,6-14
+- vállkötő [katheph]: Exod 28,7
+- boglár [mishbtsah]: Exod 28,11
+- lánc [sharahrah]: Exod 28,14
+- hósen [choshen]: Exod 28,15-30
 
 # Fegyverek
 - villogó pallos(kard) [lahat chereb]: GEN 3,24
@@ -48,12 +64,14 @@
 - Ábrahám vs GEN 14,14-15
 - Simeon és Lévi vs Sekem és férfiai (sekemi vérfürdő) GEN 34,25-26
 - Hadád vs midianiták GEN 36,35
+- Amálek Izrael ellen Refidimben: Exod 17,8-13
 
 # Hangszerek
 - lant [kinnowr]: GEN 4,21
 - síp [uwgab]: GEN 4,21
 - dob (kézidob/tamburin) [toph]: GEN 31,27
 - hegedű (hárfa) [kinnowr]: GEN 31,27
+- kürt [yowbel]: Exod 19,13
 
 # Mértékegységek
 - év
@@ -63,6 +81,8 @@
 - pénz [qsiytah]: GEN 33,19
 - dűlőföld ['erets kibrah]: GEN 35,16
 - ezüstpénz [keceph]: GEN 37,28
+- ómer [omer]: Exod 16,16
+- efa ['eyphah]: Exod 16,36
 
 # Égitestek
 - nagyobbik világító test: GEN 1,16
@@ -98,7 +118,17 @@
 - polyva [teben]: Exod 5,6
 - tarló? [qash]: Exod 5,12
 - fa [ets]: Exod 7,19
+ - sittimfa [shittah ets]: Exod 25,5
 - kemencehamu [piyach kibshan]: Exod 9,8
+- ólom [owphereth]: Exod 15,10
+- réz [nchosheth]: Exod 25,3
+- len [shesh]: Exod 25,4
+- kecskeszőr [ez]: Exod 25,4
+- kosbőr ['ayil owr]: Exod 25,5
+- borzbőr [tachash owr]: Exod 25,5
+- olaj [shemen]: Exod 25,6
+- fűszerek [besem]: Exod 25,6
+- füstölő fűszerek [cam qtoreth]: Exod 25,6
 
 # Oltárok/áldozások
 - Noé (oltár és áldozás): GEN 8,20
@@ -115,6 +145,8 @@
 - Jákób (kőoszlop és áldozás): GEN 35,14 (Bétel)
 - Jákób (emélkoszlop): GEN 35,20
 - Jákób (áldozat): GEN 46,1 (Beérseba)
+- Mózes (oltár): Exod 17,15 (Jehova-Nisszi)
+- Jetró (áldozat): Exod 18,12
 
 # Szövetségek:
 - Ábrahám-Úr: GEN 15,18
@@ -158,6 +190,13 @@
 - A nyolcadik csapás: Exod
 - A kilencedik csapás: Exod
 - A tizedik csapás: Exod
+- felhő és tűzoszlop: Exod 13,21-22
+- Felhőoszlop és az Isten angyala megvédi Izrael fiait: Exod 14,19-20
+- A Vörös-tenger kettéválasztása: Exod 14,21
+- A Vörös-tenger összezáródik: Exod 14,28
+- Fürjek és a manna: Exod 16,12-15
+- Refidimben a Hóreb sziklájából víz fakad: Exod 17,6
+- Győzelem Refidimben Amálek ellen: Exod 17,8-13
 
 # Látomások:
 - Úr Ábrahámnak beszéd látomásban: GEN 15,1-16
@@ -199,6 +238,25 @@
 - Úr mondta Mózesnek: Exod 11,1-2
 - Úr mondta Mózesnek: Exod 11,9
 - Úr szólott Mózesnek és Áronnak: Exod 12,1-20
+- Úr mondta Mózesnek és Áronnak: Exod 12,43-49
+- Úr szólt Mózesnek: Exod 13,1-2
+- Úr szólt Mózesnek: Exod 14,1-4
+- Úr monda Mózesnek: Exod 14,15-18
+- Úr szólt Mózesnek: Exod 14,26
+- Úr mondta Mózesnek: Exod 15,26
+- Úr mondta Mózesnek: Exod 16,4-5
+- Úr dicsősége megjelent a felhőben Izrael fiainak: Exod 16,10
+- Úr szólt Mózesnek: Exod 16,12
+- Úr szólt Mózesnek: Exod 19,3-6
+- Úr mondta Mózesnek: Exod 19,9
+- Úr mondta Mózesnek: Exod 19,10-13
+- Úr mondta Mózesnek és leszáll a Sínaira: Exod 19,16-21
+- Úr mondta Mózesnek: Exod 19,24
+- Szóla az Úr: Exod 20,1-17
+- Az Úr mondta Mózesnek: Exod 20,22-23,33
+- Az Úr mondta Mózesnek: Exod 24,1-2
+- Az Úr szóla Mózesnek: Exod 24,12
+- Az Úr szóla Mózesnek: Exod 25,1-
 
 # Álmok:
 - József álma testvéreiről
@@ -209,6 +267,7 @@
 
 # Források:
 - Lakhai Rói (Súrba menő úton, Kádes és Béred között) Hágár: GEN 16,14
+- Élim: Exod 15,27
 
 # Kutak:
 - Ahol Ábrahám szolgája megpihent: GEN 24,11
