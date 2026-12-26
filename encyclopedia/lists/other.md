@@ -12,7 +12,7 @@
 - jácint [leshem]: Exod 28,19
 - agát [shbuw]: Exod 28,19
 - ametiszt [achlamah]: Exod 28,19
-- krizolit [tarshiysh]: Exod 28,20
+- krizolit [tarshiysh H8658]: Exod 28,20
 - jáspis [yashpheh]: Exod 28,20
 
 # Ruházat
@@ -33,11 +33,21 @@
 - zsinór [pathiyl]: GEN 38,18
 - nyaklánc [rabiyd]: GEN 41,42
 - saru [na'al]: Exod 3,5
-- efód ['ephowd]: Exod 28,6-14
+- efód ['ephowd H646]: Exod 28,6-14
 - vállkötő [katheph]: Exod 28,7
-- boglár [mishbtsah]: Exod 28,11
+- boglár [mishbtsah H4865]: Exod 28,11
 - lánc [sharahrah]: Exod 28,14
-- hósen [choshen]: Exod 28,15-30
+- hósen [choshen H2833]: Exod 28,15-30
+- palást [me'il H4598]: Exod 28,4; Exod 28,31-35
+- kockás köntös [kethoneth H3801]: Exod 28,4; Exod 28,39
+- süveg [mitsnepheth H4701]: Exod 28,4; Exod 28,37-39
+- öv [abnet H73]: Exod 28,4; Exod 28,39
+- átkötő öv [chesheb H2805]: Exod 28,8
+- főkötők [migba'ah H4021]: Exod 28,40
+- lábravaló (gyolcsból) [miknac H4370]: Exod 28,42-43
+- aranylap [tsiyts H6731]: Exod 28,36-38
+- sodrott aranyláncok [sharsharah]: Exod 28,14
+- Urim és Tummim [urim H224; tummim H8550]: Exod 28,30
 
 # Fegyverek
 - villogó pallos(kard) [lahat chereb]: GEN 3,24
@@ -129,6 +139,13 @@
 - olaj [shemen]: Exod 25,6
 - fűszerek [besem]: Exod 25,6
 - füstölő fűszerek [cam qtoreth]: Exod 25,6
+- arany [zahab H2091]: Exod 28,5-6; Exod 28,8; Exod 28,14-15; Exod 28,22-27; Exod 28,36
+- kék fonál [tekeleth H8504]: Exod 28,5-6; Exod 28,8; Exod 28,15; Exod 28,31; Exod 28,33; Exod 28,37
+- bíborpiros fonál [argaman H713]: Exod 28,5-6; Exod 28,8; Exod 28,15; Exod 28,33
+- karmazsin fonál [towla'ath shaniy H8438 H8144]: Exod 28,5-6; Exod 28,8; Exod 28,15; Exod 28,33
+- sodrott len [shesh mashzar H8336 H7806]: Exod 28,6; Exod 28,8; Exod 28,15
+- vékony len [shesh H8336]: Exod 28,39; Exod 28,42
+- vésett kövek (pecsétmetszés szerint) [pittuach chotham H6603 H2368]: Exod 28,11; Exod 28,21; Exod 28,36
 
 # Oltárok/áldozások
 - Noé (oltár és áldozás): GEN 8,20
