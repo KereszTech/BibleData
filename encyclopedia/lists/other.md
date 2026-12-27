@@ -45,7 +45,7 @@
 - átkötő öv [chesheb H2805]: Exod 28,8
 - főkötők [migba'ah H4021]: Exod 28,40
 - lábravaló (gyolcsból) [miknac H4370]: Exod 28,42-43
-- aranylap [tsiyts H6731]: Exod 28,36-38
+- aranylap (szent korona) [tsiyts H6731]: Exod 28,36-38
 - sodrott aranyláncok [sharsharah]: Exod 28,14
 - Urim és Tummim [urim H224; tummim H8550]: Exod 28,30
 
