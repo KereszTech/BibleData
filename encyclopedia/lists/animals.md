@@ -24,12 +24,14 @@
 - teve [gamal]: GEN 12,16; Exod 9,3
 - üsző [eglah]: GEN 15,9
 - kecske (nőstény) [ez]: GEN 15,9
-- kos [ayil]: GEN 15,9
+- kos [ayil H352]: GEN 15,9; Exod 29,1; Exod 29,15-20; Exod 29,22-27; Exod 29,31-34
 - gerlice [towr]: GEN 15,9
 - galambfi [gowzal]: GEN 15,9
 - ragadozó madarak [ayit]: GEN 15,11
 - borjú [ben]: GEN 18,7
+- tulok [par H6499]: Exod 29,1; Exod 29,10-14; Exod 29,36
 - bárány (kecske) [seh]: GEN 30,32
+- bárány [kebes H3532]: Exod 29,38-41
 - (fiatal) juh/bárány [keseb]: GEN 30,32
 - kos/bak (hím kecske) [tayish]: GEN 30,35; GEN 32,14
 - nyár [lach libneh]: GEN 30,37

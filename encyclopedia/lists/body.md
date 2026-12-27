@@ -33,7 +33,12 @@
 - kar [zrowa']: GEN 49,24
 - emlők [shad]: GEN 49,25
 - nyelv [lashown]: Exod 4,10
-- vér
+- vér [dam H1818]: Exod 29,12; Exod 29,16; Exod 29,20-21
 - belső [qereb]: Exod 12,9
-
 - köröm (igazából pata) [parcah]: Exod 10,26
+- kövér [cheleb H2459]: Exod 29,13; Exod 29,22
+- májhártya [yothereth H3508]: Exod 29,13; Exod 29,22
+- vese [kilyah H3629]: Exod 29,13; Exod 29,22
+- farok [alah H451]: Exod 29,22
+- lapocka [shoq H7785]: Exod 29,22; Exod 29,27
+- szegy [chazeh H2373]: Exod 29,26-27

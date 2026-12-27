@@ -2,13 +2,16 @@
  - ennivaló [lechem]: GEN 43,31
  - kovásztalan kenyér [matstsah]: Exod 12,8
 - föld gyümölcse [priy 'adamah]: GEN 4,3
-- bor [yayin]: GEN 9,21
+- bor [yayin H3196]: GEN 9,21; Exod 29,40-41
 - lisztláng [coleth qemach]: GEN 18,6
+- búzalisztláng [solet H5560]: Exod 29,2; Exod 29,40-41
 - pogácsa [uggah]: GEN 18,6
 - elkészített borjú [ben asah]: GEN 18,6
 - vaj [chem'ah]: GEN 18,8
 - tej [chalab]: GEN 18,8
 - pogácsa (kovásztalan kenyér) [matstsah]: GEN 19,3
+ - kovásztalan kalács [challath matstsah H2471 H4682]: Exod 29,2; Exod 29,23; Exod 29,32-34
+ - kovásztalan lepény [raqiyq matstsah H7550 H4682]: Exod 29,2; Exod 29,23
 - víz
 - főzelék [naziyd]: GEN 25,29
 - főtt lencse [naziyd adash]: GEN 25,34
@@ -31,3 +34,5 @@
 - tészta [batseq]: Exod 12,34
 - húsos fazék [basar ciyr]: Exod 16,3
 - manna/mán [man]: Exod 16,15; Exod 16,31
+- lisztáldozat [minchah H4503]: Exod 29,40-41
+- italáldozat [nesek H5262]: Exod 29,40-41

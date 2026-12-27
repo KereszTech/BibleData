@@ -148,6 +148,7 @@
 - vésett kövek (pecsétmetszés szerint) [pittuach chotham H6603 H2368]: Exod 28,11; Exod 28,21; Exod 28,36
 
 # Oltárok/áldozások
+- Exod 29?
 - Noé (oltár és áldozás): GEN 8,20
 - Ábrahám (oltár): GEN 12,7
 - Ábrahám (oltár): GEN 12,8
