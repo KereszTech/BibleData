@@ -1,5 +1,5 @@
 import express from "express";
-import { applyChange } from "./src/changes.js";
+import { applyChanges } from "./src/changes.js";
 import { readFile, writeFile, rename } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
@@ -51,7 +51,7 @@ app.post("/api/change", (req, res, next) => {
     const changes = req.body.changes ?? [req.body];
     if (!Array.isArray(changes) || !changes.length)
       throw new Error("No changes to save");
-    for (const change of changes) applyChange(data, change);
+    applyChanges(data, changes);
     for (const [key, file] of Object.entries(files)) {
       if (JSON.stringify(data[key]) === before[key]) continue;
       const target = path.join(directory, file);

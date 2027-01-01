@@ -3,7 +3,7 @@ import { createRoot } from "react-dom/client";
 import Map from "./Map";
 import { Fields, PersonSelect } from "./Fields";
 import { makeGraph } from "./graph";
-import { applyChange } from "./changes";
+import { applyChanges } from "./changes";
 import "./style.css";
 function App() {
   const [data, setData] = useState(null),
@@ -45,10 +45,10 @@ function App() {
     if (busy) return false;
     try {
       const next = structuredClone(data);
-      const staged = structuredClone(change);
-      applyChange(next, staged);
+      const staged = structuredClone(Array.isArray(change) ? change : [change]);
+      applyChanges(next, staged);
       setData(next);
-      setChanges([...changes, staged]);
+      setChanges([...changes, ...staged]);
       setError("");
       return true;
     } catch (e) {
@@ -191,7 +191,9 @@ function App() {
             selected={selected}
             onSelect={choose}
             editing={editing && !picking && !busy}
-            onMove={(position) => stage({ position })}
+            onMove={(positions) =>
+              stage(positions.map((position) => ({ position })))
+            }
             focus={focus}
             viewRef={view}
           />

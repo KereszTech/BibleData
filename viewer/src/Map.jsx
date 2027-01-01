@@ -10,7 +10,8 @@ export default function Map({
 }) {
   const canvas = useRef(),
     state = useRef({ x: 0, y: 0, k: 0.15 }),
-    callbacks = useRef();
+    callbacks = useRef(),
+    selection = useRef(new Set());
   callbacks.current = { onSelect, onMove, editing };
   const redraw = useRef(() => {});
   useEffect(() => {
@@ -63,7 +64,13 @@ export default function Map({
         ctx.strokeStyle = ["father", "mother", "child"].includes(e.type)
           ? "#b7c3bd"
           : (e.to.kind === "junction" && e.to.relationshipTypes.length > 0) ||
-              ["marriage", "concubine", "fornication", "adultery", "rape"].includes(e.type)
+              [
+                "marriage",
+                "concubine",
+                "fornication",
+                "adultery",
+                "rape",
+              ].includes(e.type)
             ? "#c29666"
             : "#d3d3d3";
         ctx.setLineDash(
@@ -98,11 +105,12 @@ export default function Map({
           ctx.fillStyle = ctx.strokeStyle;
           ctx.fill();
         }
-        const label = e.to.kind === "junction"
-          ? e.to.relationshipTypes.join(" / ")
-          : ["father", "mother", "child", "parents"].includes(e.type)
-            ? ""
-            : e.type;
+        const label =
+          e.to.kind === "junction"
+            ? e.to.relationshipTypes.join(" / ")
+            : ["father", "mother", "child", "parents"].includes(e.type)
+              ? ""
+              : e.type;
         if (v.k > 0.65 && label) {
           ctx.textAlign = "center";
           ctx.fillStyle = "#75857d";
@@ -111,9 +119,21 @@ export default function Map({
         }
       }
       ctx.setLineDash([]);
+      el.setAttribute(
+        "aria-label",
+        `Bible genealogy map. Drag to pan, scroll to zoom, select a person to inspect.${editing ? ` ${selection.current.size} nodes selected.` : ""}`,
+      );
       for (const n of graph.nodes) {
         if (n.x < left || n.x > right || n.y < top || n.y > bottom) continue;
+        const active = editing
+          ? selection.current.has(n.id)
+          : n.id === selected;
         if (n.kind === "junction") {
+          if (active) {
+            ctx.strokeStyle = "#ba602f";
+            ctx.lineWidth = 2 / v.k;
+            ctx.strokeRect(n.x - 13 / v.k, n.y - 13 / v.k, 26 / v.k, 26 / v.k);
+          }
           if (n.icon) {
             ctx.save();
             ctx.font = `${16 / v.k}px "Apple Color Emoji", "Segoe UI Emoji", sans-serif`;
@@ -132,7 +152,6 @@ export default function Map({
           ctx.fillRect(n.x - size, n.y - size, size * 2, size * 2);
           continue;
         }
-        const active = n.id === selected;
         ctx.beginPath();
         ctx.arc(n.x, n.y, Math.max(7, 3 / v.k), 0, Math.PI * 2);
         ctx.fillStyle = active
@@ -159,6 +178,24 @@ export default function Map({
           );
         }
       }
+      if (drag?.rectangle) {
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.fillStyle = "#547f7025";
+        ctx.strokeStyle = "#547f70";
+        ctx.lineWidth = 1;
+        ctx.fillRect(
+          drag.start.x,
+          drag.start.y,
+          drag.x - drag.start.x,
+          drag.y - drag.start.y,
+        );
+        ctx.strokeRect(
+          drag.start.x,
+          drag.start.y,
+          drag.x - drag.start.x,
+          drag.y - drag.start.y,
+        );
+      }
     }
     const point = (e) => {
       const r = el.getBoundingClientRect();
@@ -166,6 +203,7 @@ export default function Map({
     };
     const down = (e) => {
       if (e.button !== 0) return;
+      el.focus({ preventScroll: true });
       const p = point(e),
         v = state.current;
       pointers.set(e.pointerId, p);
@@ -189,7 +227,14 @@ export default function Map({
           dist = d;
         }
       }
-      drag = { ...p, start: p, hit, moved: false };
+      drag = {
+        ...p,
+        start: p,
+        hit,
+        moved: false,
+        rectangle: callbacks.current.editing && e.shiftKey,
+        additive: e.ctrlKey || e.metaKey,
+      };
       el.setPointerCapture(e.pointerId);
     };
     const move = (e) => {
@@ -217,10 +262,19 @@ export default function Map({
         dx = p.x - drag.x,
         dy = p.y - drag.y;
       drag.moved ||= Math.hypot(p.x - drag.start.x, p.y - drag.start.y) > 4;
-      if (drag.moved && drag.hit && callbacks.current.editing) {
-        if (drag.hit.kind === "junction") drag.hit.automatic = false;
-        drag.hit.x += dx / v.k;
-        drag.hit.y += dy / v.k;
+      if (drag.rectangle) {
+        // Rectangle selection does not pan the map or move nodes.
+      } else if (drag.moved && drag.hit && callbacks.current.editing) {
+        if (!drag.targets) {
+          if (!selection.current.has(drag.hit.id))
+            selection.current = new Set([drag.hit.id]);
+          drag.targets = graph.nodes.filter((n) => selection.current.has(n.id));
+        }
+        for (const node of drag.targets) {
+          if (node.kind === "junction") node.automatic = false;
+          node.x += dx / v.k;
+          node.y += dy / v.k;
+        }
       } else if (drag.moved) {
         v.x += dx;
         v.y += dy;
@@ -237,14 +291,42 @@ export default function Map({
         return;
       }
       if (!drag) return;
-      if (drag.moved && drag.hit && callbacks.current.editing)
-        callbacks.current.onMove({
-          id: drag.hit.id,
-          x: drag.hit.x,
-          y: drag.hit.y,
-        });
-      else if (!drag.moved && drag.hit) callbacks.current.onSelect(drag.hit);
+      if (e.type !== "pointercancel") {
+        if (drag.rectangle) {
+          const v = state.current;
+          const ids = graph.nodes
+            .filter((n) => {
+              const x = n.x * v.k + v.x,
+                y = n.y * v.k + v.y;
+              return (
+                x >= Math.min(drag.start.x, drag.x) &&
+                x <= Math.max(drag.start.x, drag.x) &&
+                y >= Math.min(drag.start.y, drag.y) &&
+                y <= Math.max(drag.start.y, drag.y)
+              );
+            })
+            .map((n) => n.id);
+          selection.current = new Set(
+            drag.additive ? [...selection.current, ...ids] : ids,
+          );
+        } else if (drag.targets) {
+          callbacks.current.onMove(
+            drag.targets.map((n) => ({ id: n.id, x: n.x, y: n.y })),
+          );
+        } else if (!drag.moved) {
+          if (callbacks.current.editing) {
+            if (drag.additive && drag.hit) {
+              if (selection.current.has(drag.hit.id))
+                selection.current.delete(drag.hit.id);
+              else selection.current.add(drag.hit.id);
+            } else selection.current = new Set(drag.hit ? [drag.hit.id] : []);
+          }
+          if (drag.hit && !(callbacks.current.editing && drag.additive))
+            callbacks.current.onSelect(drag.hit);
+        }
+      }
       drag = null;
+      schedule();
     };
     const wheel = (e) => {
       e.preventDefault();
@@ -274,7 +356,7 @@ export default function Map({
       el.removeEventListener("pointercancel", up);
       el.removeEventListener("wheel", wheel);
     };
-  }, [graph, selected, viewRef]);
+  }, [graph, selected, viewRef, editing]);
   useEffect(() => {
     const el = canvas.current,
       w = el.clientWidth,
@@ -313,6 +395,13 @@ export default function Map({
   return (
     <canvas
       ref={canvas}
+      tabIndex={0}
+      onKeyDown={(event) => {
+        if (event.key === "Escape" && editing) {
+          selection.current.clear();
+          redraw.current();
+        }
+      }}
       aria-label="Bible genealogy map. Drag to pan, scroll to zoom, select a person to inspect."
     />
   );
