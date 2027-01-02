@@ -9480,5 +9480,73 @@
         "Exod 18,2-4"
       ]
     }
+  },
+  {
+    "id": 378,
+    "name": {
+      "default": "Bésaléel",
+      "defaultEN": "Bezalel",
+      "strong": "H1212",
+      "sources": [
+        "Exod 31,2"
+      ]
+    },
+    "sex": "male",
+    "father": {
+      "id": 379,
+      "sources": [
+        "Exod 31,2"
+      ]
+    },
+    "note": "Júda nemzetségéből; a szent sátor munkáira elhívott mester (Exod 31,2-5)."
+  },
+  {
+    "id": 379,
+    "name": {
+      "default": "Uri",
+      "defaultEN": "Uri",
+      "strong": "H221",
+      "sources": [
+        "Exod 31,2"
+      ]
+    },
+    "sex": "male",
+    "father": {
+      "id": 376,
+      "sources": [
+        "Exod 31,2"
+      ]
+    }
+  },
+  {
+    "id": 380,
+    "name": {
+      "default": "Aholiáb",
+      "defaultEN": "Aholiab",
+      "strong": "H171",
+      "sources": [
+        "Exod 31,6"
+      ]
+    },
+    "sex": "male",
+    "father": {
+      "id": 381,
+      "sources": [
+        "Exod 31,6"
+      ]
+    },
+    "note": "Dán nemzetségéből; Bésaléel mellé rendelt mester (Exod 31,6)."
+  },
+  {
+    "id": 381,
+    "name": {
+      "default": "Akhiszamák",
+      "defaultEN": "Ahisamach",
+      "strong": "H294",
+      "sources": [
+        "Exod 31,6"
+      ]
+    },
+    "sex": "male"
   }
 ]
