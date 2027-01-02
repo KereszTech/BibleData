@@ -36,3 +36,5 @@
 - felvigyázó [shoter]: Exod 5,14
 - szolga [ebed]: Exod 5,15
 - próféta [nbiy'ah]: Exod 15,20
+- kenetkészítő [raqach H7543]: Exod 30,25
+  - fűszercsináló [raqach H7543]: Exod 30,35

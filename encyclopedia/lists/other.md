@@ -2,6 +2,7 @@
 - arany [zahab]: GEN 2,11; GEN 2,12; GEN 13,2
 - bdellium: GEN 2,12
 - ónixkő: GEN 2,12
+ - ónix? [shcheleth H7827]: Exod 30,34
 - ezüst [keceph]: GEN 13,2
 - szárdiusz [odem]: Exod 28,17
 - topáz [pitdah]: Exod 28,17
@@ -93,6 +94,9 @@
 - ezüstpénz [keceph]: GEN 37,28
 - ómer [omer]: Exod 16,16
 - efa ['eyphah]: Exod 16,36
+- siklus [sheqel H8255]: Exod 30,13; Exod 30,15; Exod 30,24
+- gera [gerah H1626]: Exod 30,13
+- hin [hiyn H1969]: Exod 30,24
 
 # Égitestek
 - nagyobbik világító test: GEN 1,16
@@ -125,6 +129,7 @@
 - gyolcs [shesh]: GEN 41,42
 - sár(habarcs) [chomer]: Exod 1,14
 - gyanta [chemar]: Exod 2,3
+ - csepegő gyanta [nataph H5198]: Exod 30,34
 - polyva [teben]: Exod 5,6
 - tarló? [qash]: Exod 5,12
 - fa [ets]: Exod 7,19
@@ -137,8 +142,11 @@
 - kosbőr ['ayil owr]: Exod 25,5
 - borzbőr [tachash owr]: Exod 25,5
 - olaj [shemen]: Exod 25,6
+  - faolaj [shemen zayith H8081 H2132]: Exod 30,24
+  - szent kenőolaj [shemen mishchah qodesh H8081 H4888 H6944]: Exod 30,25; Exod 30,31
 - fűszerek [besem]: Exod 25,6
 - füstölő fűszerek [cam qtoreth]: Exod 25,6
+  - füstölőszer [qtoreth H7004]: Exod 30,7; Exod 30,9; Exod 30,35-37
 - arany [zahab H2091]: Exod 28,5-6; Exod 28,8; Exod 28,14-15; Exod 28,22-27; Exod 28,36
 - kék fonál [tekeleth H8504]: Exod 28,5-6; Exod 28,8; Exod 28,15; Exod 28,31; Exod 28,33; Exod 28,37
 - bíborpiros fonál [argaman H713]: Exod 28,5-6; Exod 28,8; Exod 28,15; Exod 28,33
@@ -146,6 +154,11 @@
 - sodrott len [shesh mashzar H8336 H7806]: Exod 28,6; Exod 28,8; Exod 28,15
 - vékony len [shesh H8336]: Exod 28,39; Exod 28,42
 - vésett kövek (pecsétmetszés szerint) [pittuach chotham H6603 H2368]: Exod 28,11; Exod 28,21; Exod 28,36
+- fahéj [qinnamown H7076]: Exod 30,23
+- kalmus [qaneh H7070 H1314]: Exod 30,23
+- kásia [qiddah H6916]: Exod 30,24
+- galbán [chelbnah H2464]: Exod 30,34
+- tömjén [lbownah H3828]: Exod 30,34
 
 # Oltárok/áldozások
 - Exod 29?
